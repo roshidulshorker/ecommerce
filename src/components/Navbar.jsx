@@ -26,7 +26,7 @@ const Navbar = () => {
         <img
           className="w-20"
           src="#"
-          alt="Your Logo"
+          alt="Roshidul E-commerce"
         />
       </a>
 
