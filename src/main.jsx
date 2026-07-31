@@ -8,7 +8,7 @@ import Category from './pages/Category.jsx'
 import Checkout from './pages/Checkout.jsx'
 import SignIn from './pages/SignIn.jsx'
 import SignUp from './pages/SignUp.jsx'
-import Profile from './pages/profile.jsx'
+import Profile from './pages/Profile.jsx'
 
 const router = createBrowserRouter([
   {
